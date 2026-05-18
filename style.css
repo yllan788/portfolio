@@ -1,0 +1,162 @@
+/* Style basique pour un portfolio étudiant */
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f4f6f8; /* Fond très clair */
+}
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+/* Header et Navigation */
+.main-header {
+    background: #004080; /* Bleu marine classique */
+    color: #fff;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-bottom: #002244 3px solid;
+}
+
+.main-header h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 26px;
+}
+
+.main-header nav {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.nav-links {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.nav-links li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    background: #fff;
+    margin-bottom: 30px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05); /* Ombre très légère */
+}
+
+h2 {
+    color: #004080;
+    border-bottom: 2px solid #004080;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+h3 {
+    color: #333;
+    margin-top: 25px;
+    font-size: 1.2rem;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Boutons */
+.button {
+    display: inline-block;
+    background: #004080;
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #002244;
+}
+
+/* Grilles simples avec Flexbox */
+.profil-content, .veille-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.presentation, .competences, .veille-texte, .veille-pearltrees {
+    flex: 1 1 45%;
+    min-width: 300px;
+}
+
+/* Projets et Stages (Boîtes grises) */
+.projet, .stage {
+    background: #f9f9f9;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #004080;
+}
+
+.projet h3, .stage h3 {
+    margin-top: 0;
+    color: #004080;
+}
+
+.synthese {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+    background: #eef2f5;
+    border: 1px dashed #ccc;
+}
+
+/* Footer */
+.main-footer {
+    background: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Responsive basique */
+@media(max-width: 768px) {
+    .nav-links li {
+        display: block;
+        margin: 10px 0;
+    }
+    
+    .profil-content, .veille-content {
+        flex-direction: column;
+    }
+}
