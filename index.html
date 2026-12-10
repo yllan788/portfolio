@@ -5,151 +5,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Portfolio de Yllan Roussel, étudiant en 1ère année de BTS SIO au lycée Jean Vilar.">
-    <title>Portfolio - Yllan Roussel</title>
+        content="Portfolio de Yllan Roussel, étudiant en 2ème année de BTS SIO option SLAM au lycée Jean Vilar de Plaisir.">
+    <title>Accueil - Portfolio Yllan Roussel</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header class="main-header">
         <div class="container header-container">
-            <h1>Yllan Roussel - BTS SIO</h1>
+            <a href="index.html" class="brand">Yllan<span class="purple">.</span></a>
+            <button class="menu-toggle" aria-label="Menu">&#9776;</button>
             <nav>
                 <ul class="nav-links">
-                    <li><a href="#accueil">Accueil</a></li>
-                    <li><a href="#profil">Profil</a></li>
-                    <li><a href="#projets">Projets</a></li>
-                    <li><a href="#stages">Stages</a></li>
-                    <li><a href="#veille">Veille</a></li>
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="stages.html">Stages</a></li>
+                    <li><a href="veille.html">Veille</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <main>
-        <section id="accueil" class="container">
-            <div class="intro">
-                <h2>Bonjour, je suis Yllan Roussel</h2>
-                <p>Étudiant en 1ère année de BTS SIO au lycée Jean Vilar de Plaisir.</p>
-                <p>Bienvenue sur mon portfolio étudiant qui retrace mon parcours et mes compétences !</p>
-            </div>
-        </section>
+        <section id="accueil" class="container card-section">
+            <div class="hero-grid">
+                <div>
+                    <p class="hero-greeting">Bienvenue sur mon portfolio</p>
+                    <h2 class="hero-title" style="border:none; padding-bottom:0;">Je suis <span class="purple">Yllan
+                            Roussel</span></h2>
+                    <p class="hero-typewriter"><span id="typewriter">Étudiant en 2ème année de BTS SIO
+                            (SLAM)</span><span class="cursor">|</span></p>
 
-        <section id="profil" class="container">
-            <h2>Mon Profil</h2>
-            <div class="profil-content">
-                <div class="presentation">
-                    <h3>Présentation personnelle</h3>
-                    <p>Je m'appelle Yllan Roussel, j'ai 18 ans et je suis actuellement en première année de BTS SIO
-                        (Services Informatiques aux Organisations) au Lycée Jean Vilar situé à Plaisir.</p>
-
-                    <h3>Le BTS SIO</h3>
-                    <p>Cette formation prépare aux métiers de l'informatique de gestion. Elle forme des techniciens
-                        supérieurs capables de répondre aux besoins informatiques des entreprises (développement
-                        d'applications, administration réseau, cybersécurité).</p>
-
-                    <h3>Parcours & CV</h3>
-                    <p>Avant d'intégrer ce cursus, j'ai obtenu mon baccalauréat. Vous pouvez retrouver plus de détails
-                        sur mes expériences et formations dans mon CV.</p>
-                    <a href="Yllan Roussel CV.pdf" target="_blank" class="button">Télécharger mon CV</a>
-
-                    <h3>Contact</h3>
-                    <ul>
-                        <li>Email : yllanroussel289@gmail.com</li>
-                        <li>Localisation : Plaisir, France</li>
-                    </ul>
-                </div>
-
-                <div class="competences">
-                    <h3>Mes Compétences</h3>
-                    <p>Voici un aperçu des technologies et outils que j'apprends à maîtriser durant mon cursus :</p>
-                    <ul>
-                        <li><strong>Développement Web :</strong> HTML5, CSS3, PHP, JavaScript (Bases)</li>
-                        <li><strong>Développement Logiciel :</strong> Python, Algorithmique</li>
-                        <li><strong>Bases de données :</strong> SQL, MySQL / MariaDB, Méthode Merise</li>
-                        <li><strong>Infrastructures & Outils :</strong> Git & GitHub</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="projets" class="container">
-            <h2>Projets et Réalisations en Formation</h2>
-
-            <div class="projet">
-                <h3>Projet 1 : </h3>
-                <p><strong>Période :</strong> </p>
-                <p><strong>Objectifs :</strong> </p>
-                <p><strong>Organisation :</strong> </p>
-                <p><strong>Réalisations :</strong> </p>
-            </div>
-
-            <div class="projet">
-                <h3>Projet 2 : </h3>
-                <p><strong>Période :</strong> </p>
-                <p><strong>Objectifs :</strong> </p>
-                <p><strong>Organisation :</strong> </p>
-                <p><strong>Réalisations :</strong> </p>
-            </div>
-
-            <div class="synthese">
-                <h3>Tableau de synthèse E5</h3>
-                <p>Voici le tableau récapitulatif de l'ensemble des compétences acquises lors de mes projets et stages
-                    pour l'épreuve E5 du BTS SIO.</p>
-                <a href="tableau-synthese-E5.pdf" target="_blank" class="button">Consulter le Tableau E5 (.pdf)</a>
-            </div>
-        </section>
-
-        <section id="stages" class="container">
-            <h2>Stages</h2>
-
-            <div class="stage">
-                <h3>Stage de 1ère année (Mai - Juin 2026)</h3>
-                <p><strong>Description de l'entreprise :</strong> Stage conventionné réalisé au sein de Kontron, dans le
-                    secteur du développement et de la programmation.</p>
-                <p><strong>Missions confiées :</strong></p>
-                <ul>
-                    <li>Création de différents programmes pour l'entreprise.</li>
-                </ul>
-            </div>
-
-            <div class="stage">
-                <h3>Stage de 2ème année (À venir - 2027)</h3>
-                <p>Ce stage de fin d'étude me permettra d'approfondir mes compétences techniques et de prendre part à
-                    des projets de plus grande envergure au sein d'une équipe professionnelle.</p>
-            </div>
-        </section>
-
-        <section id="veille" class="container">
-            <h2>Veille Technologique</h2>
-
-            <div class="veille-content">
-                <div class="veille-texte">
-                    <h3>Définition de la veille technologique</h3>
-                    <p>La veille technologique consiste à s'informer de façon systématique sur les techniques les plus
-                        récentes et sur leur mise à disposition commerciale. C'est une pratique indispensable pour
-                        maintenir ses compétences à jour dans notre domaine de l'informatique en constante évolution.
+                    <p>Je m'appelle <strong>Yllan Roussel</strong>, j'ai 19 ans et je suis actuellement étudiant en
+                        <strong>2ème année de BTS SIO</strong> (Services Informatiques aux Organisations), spécialité
+                        <strong>SLAM</strong> (Solutions Logicielles et Applications Métiers), au Lycée Jean Vilar de
+                        Plaisir.
                     </p>
+                    <p>Ce site statique a pour objectif de présenter mon parcours scolaire et professionnel, les
+                        compétences techniques que j'ai développées au cours de mes deux années de formation, ainsi que
+                        les projets et stages réalisés dans le cadre de la préparation aux épreuves du BTS, notamment
+                        l'épreuve E5.</p>
+                    <p>Vous trouverez également sur ce portfolio ma veille technologique consacrée au Cloud Computing,
+                        que j'alimente régulièrement à l'aide de différents outils de suivi.</p>
 
-                    <h3>Mon sujet : Les clouds</h3>
-                    <p>Pour ma veille, j'ai choisi de m'intéresser aux clouds </p>
-
-                    <h3>Outils et Méthodes</h3>
-                    <ul>
-                        <li><strong>Google Alerts :</strong> Mots clés comme "clouds", "nouveautés clouds"</li>
-                    </ul>
+                    <a href="profil.html" class="button">Découvrir mon profil</a>
+                    <a href="Yllan Roussel CV.pdf" target="_blank" class="button button-outline">Télécharger mon CV</a>
                 </div>
 
-                <div class="veille-pearltrees">
-                    <h3>Suivi des articles via Pearltrees</h3>
-                    <p>Voici mon espace Pearltrees où je classe les articles pertinents trouvés lors de ma veille :</p>
-                    <iframe src="https://www.pearltrees.com/yllan_/les-clouds/id103002762?embed=2&d=20260518159"
-                        width="100%" height="500" style="border:0px;" allowtransparency="true"></iframe><span
-                        style="display:block; padding-top:2px; color:#818181; font-size:13px;"><a
-                            href="https://www.pearltrees.com/yllan_/les-clouds/id103002762"
-                            style=" color:#818181; font-size:13px;" target="_blank">Les clouds</a>, par <a
-                            href="https://www.pearltrees.com/yllan_" style=" color:#818181; font-size:13px;"
-                            target="_blank">yllan_</a></span>
+                <div class="code-card">
+                    <div class="code-card-header">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                        <span>profil.json</span>
+                    </div>
+                    <pre>{
+  <span class="code-key">"nom"</span>: <span class="code-str">"Yllan Roussel"</span>,
+  <span class="code-key">"age"</span>: 19,
+  <span class="code-key">"formation"</span>: <span class="code-str">"BTS SIO - Option SLAM"</span>,
+  <span class="code-key">"niveau"</span>: <span class="code-str">"2ème année"</span>,
+  <span class="code-key">"etablissement"</span>: <span class="code-str">"Lycée Jean Vilar, Plaisir"</span>,
+  <span class="code-key">"stage_recherche"</span>: <span class="code-str">"11 janv. – 26 févr. 2027"</span>,
+  <span class="code-key">"veille"</span>: <span class="code-str">"Cloud Computing"</span>
+}</pre>
                 </div>
             </div>
         </section>
@@ -157,7 +76,7 @@
 
     <footer class="main-footer">
         <div class="container">
-            <p>&copy; 2026 Yllan Roussel - Portfolio BTS SIO au Lycée Jean Vilar</p>
+            <p>&copy; 2026 - Yllan Roussel | Portfolio BTS SIO SLAM - Lycée Jean Vilar de Plaisir</p>
         </div>
     </footer>
     <script src="script.js"></script>
